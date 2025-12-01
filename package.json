@@ -1,0 +1,44 @@
+{
+  "name": "alter",
+  "version": "1.0.0",
+  "description": "A CLI tool to view cryptocurrency charts, prices, and real-time data using Coinbase CDP API",
+  "main": "dist/index.js",
+  "bin": {
+    "alter": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node --watch src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "cli",
+    "cryptocurrency",
+    "coinbase",
+    "price",
+    "chart"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@neabyte/candlestick-cli": "^1.1.2",
+    "@types/asciichart": "^1.5.8",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "asciichart": "^1.5.25",
+    "axios": "^1.6.0",
+    "candlestick-cli": "^1.1.1",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.0",
+    "commander": "^12.0.0",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.0.0",
+    "ora": "^8.0.0"
+  }
+}
