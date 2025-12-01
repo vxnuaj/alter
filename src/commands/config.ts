@@ -26,10 +26,10 @@ export function configCommand() {
   console.log(chalk.bold('\nConfiguration Options:'));
 
   if (hasCoinGeckoKey) {
-    console.log(chalk.green('✅ CoinGecko API key configured! Full rate limits available.'));
+    console.log(chalk.green('CoinGecko API key configured! Full rate limits available.'));
     console.log(chalk.gray('Using high-speed CoinGecko API with no throttling.'));
   } else {
-    console.log(chalk.yellow('⚠️  No CoinGecko API key. Using free tier (rate limited).'));
+    console.log(chalk.yellow('No CoinGecko API key. Using free tier (rate limited).'));
     console.log(chalk.cyan('\nTo remove rate limits, configure CoinGecko API key:'));
     console.log(chalk.gray('1. Get free API key from: https://www.coingecko.com/en/api'));
     console.log(chalk.gray('2. Set environment variable:'));

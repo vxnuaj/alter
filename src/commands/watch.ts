@@ -95,7 +95,7 @@ export async function watchCommand(symbol: string, options: { currency: string; 
       if (lastPrice !== null) {
         const priceChange = currentPrice - lastPrice;
         const priceColor = priceChange >= 0 ? chalk.green : chalk.red;
-        const changeSymbol = priceChange >= 0 ? '↑' : '↓';
+        const changeSymbol = priceChange >= 0 ? '+' : '-';
 
         process.stdout.write(
           chalk.gray(`[${timestamp}] ${dataSource} `) +
